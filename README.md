@@ -28,6 +28,8 @@ PPT Input
 → Accumulate & Merge  
 → Final Lecture Video
 
+![Agent Flow](architecture/agent_flow.mmd)
+
 ## Tech Stack
 
 - Python
