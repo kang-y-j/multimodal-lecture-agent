@@ -1,0 +1,14 @@
+flowchart TD
+    A[PPT Input] --> B[Parse PPT<br/>SlideState 생성]
+
+    B --> C[Search Node<br/>(외부 검색 기반 보강)]
+    C --> D[Text Summary Node]
+
+    D --> E[Script Generation Node<br/>(Context-aware)]
+    E --> F[TTS Node]
+
+    F --> G[Accumulate Step<br/>(다음 슬라이드)]
+    G -->|CONTINUE| C
+    G -->|DONE| H[Merge Output]
+
+    H --> I[Final Lecture Video]
